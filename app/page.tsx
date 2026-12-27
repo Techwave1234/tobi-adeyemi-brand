@@ -260,7 +260,7 @@ export default function HomePage() {
 
               <div className="relative aspect-[4/5] overflow-hidden rounded-[2.3rem] border border-white/10 bg-ink-800 shadow-card sm:aspect-[3/4]">
                 <Image
-                  src="/images/hero-a.jpg"
+                  src="/images/hero-tobi.jpg"
                   alt="Tobi Adeyemi, Nigerian creator economy coach"
                   fill
                   priority
@@ -397,10 +397,10 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="absolute -bottom-1 right-0 w-36 overflow-hidden rounded-[1.75rem] border-4 border-cream bg-ink shadow-card sm:w-44">
+              <div className="absolute -right-3 -top-6 w-36 rotate-3 overflow-hidden rounded-[1.75rem] border-4 border-cream bg-ink shadow-card transition duration-500 hover:rotate-0 sm:w-44">
                 <div className="relative aspect-[4/5]">
                   <Image
-                    src="/images/hero-a.jpg"
+                    src="/images/hero-tobi.jpg"
                     alt="Tobi Adeyemi smiling in a portrait"
                     fill
                     sizes="176px"

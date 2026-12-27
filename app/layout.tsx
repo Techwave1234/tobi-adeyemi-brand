@@ -56,9 +56,9 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
-        url: "/images/hero-a.jpg",
-        width: 1200,
-        height: 630,
+        url: "/images/hero-tobi.jpg",
+        width: 880,
+        height: 1184,
         alt: `${siteConfig.name}, ${siteConfig.role}`,
       },
     ],
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — Stop Posting for Likes. Start Selling for Naira.`,
     description: siteConfig.description,
-    images: ["/images/hero-a.jpg"],
+    images: ["/images/hero-tobi.jpg"],
     creator: "@tobiadeyemi",
   },
   robots: {

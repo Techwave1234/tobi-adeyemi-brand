@@ -112,7 +112,7 @@ export default function AboutPage() {
               />
               <div className="relative aspect-[3/4] overflow-hidden rounded-[2.25rem] border border-white/10 bg-ink-800 shadow-card">
                 <Image
-                  src="/images/hero-a.jpg"
+                  src="/images/hero-tobi.jpg"
                   alt="Tobi Adeyemi, creator economy coach, in a studio portrait"
                   fill
                   priority
