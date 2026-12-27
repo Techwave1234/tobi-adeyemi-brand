@@ -48,7 +48,7 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink pb-16 pt-28 sm:pt-36 lg:pb-24">
         <div
-          className="absolute inset-0 bg-grid opacity-35"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div
@@ -243,7 +243,7 @@ export default function AboutPage() {
           <Reveal>
             <div className="relative overflow-hidden rounded-[2.25rem] bg-gold p-8 text-ink sm:p-12">
               <div
-                className="absolute inset-0 bg-grid-dark opacity-60"
+                className="absolute inset-0 bg-noise"
                 aria-hidden="true"
               />
               <div className="relative grid items-center gap-8 lg:grid-cols-[1fr_auto]">

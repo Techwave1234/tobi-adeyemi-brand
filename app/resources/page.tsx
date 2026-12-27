@@ -79,7 +79,7 @@ export default function ResourcesPage() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink pb-16 pt-32 sm:pb-20 sm:pt-40">
         <div
-          className="absolute inset-0 bg-grid opacity-40"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div
@@ -312,7 +312,7 @@ export default function ResourcesPage() {
       {/* CTA */}
       <section className="relative overflow-hidden bg-gold text-ink">
         <div
-          className="absolute inset-0 bg-grid-dark opacity-60"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div className="container-shell relative py-16 sm:py-20">

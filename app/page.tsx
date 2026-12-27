@@ -153,7 +153,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink pb-12 pt-28 sm:pt-32 lg:pb-16">
         <div
-          className="absolute inset-0 bg-grid opacity-40"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div
@@ -165,7 +165,7 @@ export default function HomePage() {
           aria-hidden="true"
         />
 
-        <div className="container-shell relative grid items-center gap-10 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10">
+        <div className="container-shell relative grid items-start gap-10 lg:grid-cols-[1.12fr_0.88fr] lg:gap-12">
           <div>
             <Reveal>
               <span className="inline-flex items-center gap-2 rounded-full border border-gold/25 bg-gold/10 px-4 py-2 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-gold">
@@ -351,9 +351,9 @@ export default function HomePage() {
           className="absolute -left-32 top-20 h-80 w-80 rounded-full bg-gold/15 blur-[110px]"
           aria-hidden="true"
         />
-        <div className="container-shell relative grid items-center gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:gap-14">
+        <div className="container-shell relative grid items-start gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
           <Reveal>
-            <div className="relative mx-auto max-w-[400px] pb-6 pr-5 sm:max-w-[440px]">
+            <div className="relative mx-auto max-w-[400px] pb-6 pr-5 lg:-rotate-1 sm:max-w-[440px]">
               <div
                 className="absolute -inset-4 rounded-[2.5rem] border border-ink/10"
                 aria-hidden="true"
@@ -460,7 +460,7 @@ export default function HomePage() {
       {/* Flagship course */}
       <section className="relative overflow-hidden bg-ink py-16 sm:py-24">
         <div
-          className="absolute inset-0 bg-grid opacity-25"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div
@@ -485,7 +485,7 @@ export default function HomePage() {
 
           <Reveal className="mt-10">
             <div className="relative overflow-hidden rounded-[2.25rem] border border-gold/20 bg-gradient-to-br from-ink-800 via-ink to-ink-950 shadow-card">
-              <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
+              <div className="grid lg:grid-cols-[0.84fr_1.16fr]">
                 <div className="relative min-h-[220px] sm:min-h-[280px] lg:min-h-full">
                   <Image
                     src={featured.coverImage}
@@ -708,7 +708,7 @@ export default function HomePage() {
             {steps.map((step, index) => {
               const Icon = step.icon;
               return (
-                <Reveal key={step.title} delay={index * 0.08}>
+                <Reveal key={step.title} delay={index * 0.08} className={index === 1 ? "lg:mt-8" : ""}>
                   <div className="group relative flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-ink/10 bg-ink p-5 text-cream shadow-[0_20px_50px_rgba(8,8,10,0.14)] transition duration-500 hover:-translate-y-1.5 hover:border-gold/40 hover:shadow-[0_30px_70px_rgba(8,8,10,0.24)] sm:p-6">
                     <span
                       className="absolute right-5 top-4 font-display text-5xl font-extrabold text-white/[0.05]"
@@ -778,7 +778,7 @@ export default function HomePage() {
               <Reveal
                 key={testimonial.id}
                 delay={index * 0.08}
-                className="h-full"
+                className={`h-full ${index % 2 === 1 ? "xl:mt-8" : ""}`}
               >
                 <TestimonialCard testimonial={testimonial} />
               </Reveal>
@@ -802,11 +802,11 @@ export default function HomePage() {
                 aria-hidden="true"
               />
               <div
-                className="absolute inset-0 bg-grid opacity-25"
+                className="absolute inset-0 bg-noise"
                 aria-hidden="true"
               />
 
-              <div className="relative grid items-center gap-9 lg:grid-cols-[0.82fr_1.18fr] lg:gap-12">
+              <div className="relative grid items-start gap-9 lg:grid-cols-[0.78fr_1.22fr] lg:gap-12">
                 <div className="group">
                   <EbookMockup />
                 </div>
@@ -856,11 +856,11 @@ export default function HomePage() {
       {/* Final CTA */}
       <section className="relative overflow-hidden bg-gold text-ink">
         <div
-          className="absolute inset-0 bg-grid-dark opacity-60"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div className="container-shell relative py-14 sm:py-16">
-          <Reveal className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
+          <Reveal className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
             <div className="max-w-3xl">
               <p className="text-[0.68rem] font-bold uppercase tracking-[0.22em] text-ink/55">
                 Your next move

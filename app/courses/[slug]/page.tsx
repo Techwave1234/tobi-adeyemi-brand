@@ -148,7 +148,7 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink pb-16 pt-28 sm:pt-36 lg:pb-24">
         <div
-          className="absolute inset-0 bg-grid opacity-35"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div

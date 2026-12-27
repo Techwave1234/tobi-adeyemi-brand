@@ -15,7 +15,7 @@ export function LegalPage({
     <>
       <section className="relative overflow-hidden bg-ink pb-14 pt-32 sm:pb-16 sm:pt-40">
         <div
-          className="absolute inset-0 bg-grid opacity-30"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div className="container-shell relative">

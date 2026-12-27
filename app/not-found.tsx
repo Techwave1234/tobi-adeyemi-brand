@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/button-link";
 export default function NotFound() {
   return (
     <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink pb-20 pt-28">
-      <div className="absolute inset-0 bg-grid opacity-35" aria-hidden="true" />
+      <div className="absolute inset-0 bg-noise" aria-hidden="true" />
       <div
         className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/15 blur-[120px]"
         aria-hidden="true"

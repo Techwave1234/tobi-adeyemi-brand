@@ -27,7 +27,7 @@ export default function CoursesPage() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink pb-12 pt-28 sm:pb-16 sm:pt-36">
         <div
-          className="absolute inset-0 bg-grid opacity-40"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div

@@ -74,7 +74,7 @@ export default function ContactPage() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink pb-16 pt-32 sm:pb-20 sm:pt-40">
         <div
-          className="absolute inset-0 bg-grid opacity-40"
+          className="absolute inset-0 bg-noise"
           aria-hidden="true"
         />
         <div
