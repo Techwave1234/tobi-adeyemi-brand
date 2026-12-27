@@ -17,6 +17,7 @@ import {
   getCourseBuyLink,
   getCourseQuestionLink,
   getOtherCourses,
+  getSplitPayment,
   getTestimonials,
   siteConfig,
 } from "@/lib/content";
@@ -81,6 +82,7 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
   const questionLink = getCourseQuestionLink(course);
   const courseTestimonials = getTestimonials(course.testimonialIds);
   const otherCourses = getOtherCourses(course.slug).slice(0, 2);
+  const splitPayment = getSplitPayment(course.price);
 
   const curriculumItems = course.curriculum.map((module, index) => ({
     id: `module-${index + 1}`,
@@ -188,6 +190,25 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
                 <p className="mt-5 max-w-xl text-base leading-7 text-cream/65 sm:text-lg">
                   {course.tagline}
                 </p>
+
+                <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                  <div className="rounded-2xl border border-white/10 bg-white/[0.035] p-4">
+                    <p className="text-[0.6rem] font-bold uppercase tracking-[0.18em] text-gold">
+                      Who it&apos;s for
+                    </p>
+                    <p className="mt-2 text-sm leading-6 text-cream/75">
+                      {course.audience}
+                    </p>
+                  </div>
+                  <div className="rounded-2xl border border-gold/20 bg-gold/[0.06] p-4">
+                    <p className="text-[0.6rem] font-bold uppercase tracking-[0.18em] text-gold">
+                      What you leave with
+                    </p>
+                    <p className="mt-2 text-sm leading-6 text-cream/75">
+                      {course.primaryOutcome}
+                    </p>
+                  </div>
+                </div>
               </Reveal>
 
               <Reveal delay={0.1}>
@@ -204,25 +225,46 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
                   <span>{course.duration}</span>
                 </div>
 
-                <div className="mt-8 flex flex-wrap items-end gap-4">
-                  <div>
-                    <span className="block text-[0.65rem] uppercase tracking-[0.18em] text-cream/40">
-                      One-time payment
+                <div className="mt-8">
+                  <div className="flex flex-wrap items-center gap-3">
+                    <span className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-gold">
+                      Enrolment open
                     </span>
-                    <span className="mt-1 block font-display text-4xl font-bold text-cream">
+                    <span className="inline-flex items-center gap-1.5 text-[0.65rem] font-semibold text-cream/50">
+                      <span
+                        className="h-1.5 w-1.5 rounded-full bg-gold"
+                        aria-hidden="true"
+                      />
+                      Instant access
+                    </span>
+                  </div>
+                  <div className="mt-2 flex flex-wrap items-end gap-3">
+                    <span className="font-display text-4xl font-bold text-cream sm:text-5xl">
                       {formatNaira(course.price)}
                     </span>
                     {course.compareAtPrice ? (
-                      <span className="text-sm text-cream/40 line-through">
-                        {formatNaira(course.compareAtPrice)}
-                      </span>
+                      <>
+                        <span className="pb-1.5 text-sm text-cream/40 line-through">
+                          {formatNaira(course.compareAtPrice)}
+                        </span>
+                        <span className="mb-1.5 rounded-full bg-gold/15 px-2.5 py-1 text-[0.62rem] font-semibold text-gold">
+                          Save {formatNaira(course.compareAtPrice - course.price)}
+                        </span>
+                      </>
                     ) : null}
                   </div>
+                  <p className="mt-2 text-xs leading-5 text-cream/50">
+                    or 2 payments of{" "}
+                    <span className="font-semibold text-gold">
+                      {formatNaira(splitPayment)}
+                    </span>
+                    . Ask on WhatsApp to set it up.
+                  </p>
                 </div>
 
                 <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                   <ButtonLink href={buyLink} external size="lg">
-                    Buy Now
+                    Enrol Now — {formatNaira(course.price)}
                   </ButtonLink>
                   <ButtonLink
                     href={questionLink}
@@ -235,8 +277,8 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
                 </div>
 
                 <p className="mt-4 text-xs leading-5 text-cream/40">
-                  Pay securely with Paystack or request bank transfer details on
-                  WhatsApp.
+                  Secure Paystack checkout or bank transfer. Access is sent
+                  immediately after payment.
                 </p>
 
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs text-cream/45">
@@ -309,14 +351,15 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
           <div>
             <span className="eyebrow-dark">
               <span className="h-px w-6 bg-current" aria-hidden="true" />
-              What you&apos;ll learn
+              Outcomes, not theory
             </span>
             <h2 className="mt-4 text-balance text-3xl font-bold tracking-tightest text-ink sm:text-4xl">
-              Skills you can use the same day.
+              What you walk away with.
             </h2>
             <p className="mt-5 text-base leading-7 text-ink/65">
-              By the end of this course, you will have a clear offer, a simple
-              content plan and the confidence to start selling.
+              Each module ends with an action you can take the same day — not
+              notes you will never open again. Here is what changes after you
+              go through the course:
             </p>
           </div>
 
@@ -467,8 +510,9 @@ export default function CourseDetailPage({ params }: CoursePageProps) {
                 </h2>
                 <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-cream/60 sm:text-base">
                   Join {course.students.toLocaleString("en-NG")}+ students who
-                  are learning to sell what they know. Get instant access after
-                  payment.
+                  are learning to sell what they know. Pay in full or split it
+                  into 2 payments of {formatNaira(splitPayment)}. Instant access
+                  after payment.
                 </p>
                 <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                   <ButtonLink href={buyLink} external size="lg">

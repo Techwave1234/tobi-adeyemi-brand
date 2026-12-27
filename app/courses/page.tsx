@@ -9,14 +9,14 @@ import { courses, siteConfig, whatsappUrl } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Courses for Nigerian Creators",
   description:
-    "Explore practical digital courses by Tobi Adeyemi: The Content-to-Cash System, Reels That Convert and The Digital Product Blueprint. Learn to earn from your audience.",
+    "Explore practical digital courses by Tobi Adeyemi: The Content-to-Cash System, Reels That Convert and The Digital Product Blueprint. Learn to sell your offer on WhatsApp, Instagram and simple payment links.",
   alternates: {
     canonical: "/courses",
   },
   openGraph: {
     title: "Courses for Nigerian Creators | Tobi Adeyemi",
     description:
-      "Practical, self-paced courses that help Nigerian creators turn attention into income.",
+      "Three focused, self-paced courses that help Nigerian creators turn attention into naira.",
     url: `${siteConfig.url}/courses`,
   },
 };
@@ -42,13 +42,13 @@ export default function CoursesPage() {
               Courses
             </span>
             <h1 className="mt-4 max-w-4xl text-balance text-4xl font-extrabold leading-[1.03] tracking-tightest text-cream sm:text-6xl">
-              Learn the system. Build your offer.{" "}
+              Learn the system. Package the offer.{" "}
               <span className="text-gradient-gold">Get paid.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-cream/65 sm:text-lg">
-              Practical, self-paced courses for Nigerian creators who want to
-              earn from their knowledge. No fluff, no theory, no 40-hour
-              lectures.
+              Three focused programmes for Nigerian creators. No 40-hour
+              lectures. No theory you cannot use on Monday. Just the offer, the
+              content and the sales scripts you need for your next step.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="#courses-list" size="lg">
@@ -73,7 +73,7 @@ export default function CoursesPage() {
                 <Sparkles className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
                 Lifetime access
               </span>
-              <span>Practical templates included</span>
+              <span>Templates and scripts included</span>
               <span>Learn on your phone or laptop</span>
               <span>Prices in Naira</span>
             </div>
@@ -87,9 +87,9 @@ export default function CoursesPage() {
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading
               tone="dark"
-              eyebrow="Self-paced programmes"
-              title="Choose the course that matches your next step."
-              description="Every course includes lifetime access, practical templates and real examples from Nigerian creators."
+              eyebrow="Start here"
+              title="One of these is your next step."
+              description="The flagship helps you sell your first offer. Reels That Convert sharpens your short videos. The Digital Product Blueprint helps you launch a product that keeps selling."
             />
             <div className="flex w-fit items-center gap-2 rounded-full border border-ink/10 bg-white/60 px-4 py-2 text-xs font-medium text-ink/60">
               <span className="h-2 w-2 rounded-full bg-gold" aria-hidden="true" />
@@ -108,8 +108,9 @@ export default function CoursesPage() {
           <Reveal delay={0.15}>
             <div className="mt-10 flex flex-col gap-4 rounded-[1.75rem] border border-ink/10 bg-cream-50 p-6 text-sm leading-6 text-ink/60 sm:flex-row sm:items-center sm:justify-between sm:p-7">
               <p>
-                All courses come with lifetime access and free updates. Need a
-                payment plan? You can ask for one before you buy.
+                Every course comes with lifetime access, templates and free
+                updates. You can pay in full or split it into 2 payments — just
+                ask on WhatsApp before you buy.
               </p>
               <a
                 href={whatsappUrl(
@@ -136,13 +137,13 @@ export default function CoursesPage() {
                   <span className="h-px w-6 bg-current" aria-hidden="true" />
                   Need help choosing?
                 </span>
-                <h2 className="mt-4 text-balance text-3xl font-bold tracking-tightest text-cream sm:text-4xl">
-                  Tell me where you are, and I will point you to the right
-                  course.
+                <h2 className="mt-4 max-w-3xl text-balance text-3xl font-bold tracking-tightest text-cream sm:text-4xl">
+                  Tell me what you sell and where you are stuck. I will tell you
+                  which course fits — or if you should not buy yet.
                 </h2>
                 <p className="mt-4 max-w-2xl text-sm leading-7 text-cream/60 sm:text-base">
-                  Send one message on WhatsApp. I usually reply within a few
-                  hours.
+                  One WhatsApp message is enough. I read and answer them myself,
+                  usually within a few hours. No pressure.
                 </p>
               </div>
               <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">

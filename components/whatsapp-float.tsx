@@ -1,12 +1,44 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { whatsappUrl } from "@/lib/content";
+import { usePathname } from "next/navigation";
+import { getCourse, siteConfig, whatsappUrl } from "@/lib/content";
+
+function getContextMessage(pathname: string) {
+  if (pathname === "/courses") {
+    return "Hi Tobi, I am not sure which course is right for me. Can you help me choose?";
+  }
+
+  if (pathname.startsWith("/courses/")) {
+    const slug = pathname.split("/")[2] ?? "";
+    const course = getCourse(slug);
+    if (course) {
+      return `Hi Tobi, I have a question about "${course.title}". Can you help me?`;
+    }
+  }
+
+  if (pathname === "/resources") {
+    return "Hi Tobi, I just downloaded the 7-Day Content Planner. I want to ask about my next step.";
+  }
+
+  if (pathname === "/about") {
+    return "Hi Tobi, I read your story and I want to ask about your courses.";
+  }
+
+  if (pathname === "/contact") {
+    return "Hi Tobi, I would like to talk about working together.";
+  }
+
+  return siteConfig.whatsappDefaultMessage;
+}
 
 export function WhatsAppFloat() {
+  const pathname = usePathname();
+  const href = whatsappUrl(getContextMessage(pathname));
+
   return (
     <motion.a
-      href={whatsappUrl()}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Tobi on WhatsApp"

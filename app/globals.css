@@ -15,6 +15,24 @@ html {
 body {
   @apply bg-ink font-sans text-cream antialiased;
   text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a30;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d9a84a;
 }
 
 ::selection {

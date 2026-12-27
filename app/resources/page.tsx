@@ -94,12 +94,12 @@ export default function ResourcesPage() {
               Free resources
             </span>
             <h1 className="mt-4 max-w-4xl text-balance text-4xl font-extrabold leading-[1.03] tracking-tightest text-cream sm:text-6xl">
-              Free resources to help you create, sell and grow.
+              Free resources for creators who are ready to sell, not just post.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-cream/65 sm:text-lg">
-              Start with the free planner. Then join the community for weekly
-              prompts, feedback and simple lessons that help you earn from what
-              you know.
+              Start with the 7-Day Content Planner. Then join the WhatsApp
+              community for weekly prompts, honest feedback and simple lessons
+              that help you earn from what you already know.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="#planner" size="lg">
@@ -136,20 +136,20 @@ export default function ResourcesPage() {
                 Free lead magnet
               </span>
               <h2 className="mt-4 text-balance text-3xl font-bold tracking-tightest text-ink sm:text-4xl lg:text-[2.75rem] lg:leading-[1.08]">
-                The 7-Day Content Planner
+                Your next 7 posts can bring in your next customer.
               </h2>
               <p className="mt-5 max-w-xl text-base leading-7 text-ink/65">
-                Turn scattered posting into a simple week that attracts the
-                right people and invites them to buy. This is the same planning
-                method I use before every launch.
+                The free 7-Day Content Planner gives you one sharp post idea per
+                day, plus the offer post framework I use to turn attention into
+                WhatsApp conversations and real payments.
               </p>
 
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {[
-                  "A clear action for each day",
-                  "A simple offer post framework",
-                  "Your daily 20-minute checklist",
-                  "A weekly review you can repeat",
+                  "7 daily prompts — no blank-page panic",
+                  "The 'soft offer' post template that gets replies",
+                  "A 20-minute daily checklist",
+                  "Works on Instagram, WhatsApp status and TikTok",
                 ].map((item) => (
                   <li
                     key={item}
@@ -166,11 +166,11 @@ export default function ResourcesPage() {
 
               <div className="mt-8 rounded-[1.75rem] bg-ink p-6 text-cream sm:p-8">
                 <p className="font-display text-xl font-bold tracking-tight">
-                  Get it now
+                  Send me the planner
                 </p>
                 <p className="mt-2 text-sm leading-6 text-cream/60">
-                  Enter your email and the planner opens right away. You can
-                  print it or save it as a PDF.
+                  Enter your email and the planner opens right away. Read it on
+                  your phone, print it or save it as a PDF.
                 </p>
                 <LeadMagnetForm />
               </div>

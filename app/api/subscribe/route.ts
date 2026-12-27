@@ -55,16 +55,14 @@ export async function POST(request: Request) {
     }
 
     // Vercel functions do not have a permanent local disk. Until a form service
-    // or webhook is set, return a clear message instead of silently losing data.
+    // or webhook is set, still deliver the planner and tell the UI that the
+    // email was not stored, so the visitor is not blocked.
     if (process.env.VERCEL) {
-      return NextResponse.json(
-        {
-          ok: false,
-          error:
-            "The email list is not connected yet. Please use WhatsApp or email for now.",
-        },
-        { status: 503 }
-      );
+      return NextResponse.json({
+        ok: true,
+        downloadUrl: DOWNLOAD_URL,
+        stored: false,
+      });
     }
 
     // Local development: save leads on this machine in .data/leads.jsonl.

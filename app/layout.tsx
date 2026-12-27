@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     "Instagram monetisation",
     "creator coach Lagos",
     "online course Nigeria",
+    "WhatsApp sales for creators",
+    "Selar digital products",
+    "Paystack creator course",
   ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: `${siteConfig.name} — Turn your content into income`,
+    title: `${siteConfig.name} — Stop Posting for Likes. Start Selling for Naira.`,
     description: siteConfig.description,
     images: [
       {
@@ -62,7 +65,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} — Turn your content into income`,
+    title: `${siteConfig.name} — Stop Posting for Likes. Start Selling for Naira.`,
     description: siteConfig.description,
     images: ["/images/hero-a.jpg"],
     creator: "@tobiadeyemi",

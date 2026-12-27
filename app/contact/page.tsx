@@ -93,7 +93,8 @@ export default function ContactPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-cream/65 sm:text-lg">
               For brand partnerships, speaking, private coaching or course
-              support, send me a message. I read every one.
+              support, send me a message. I read every one myself — no
+              gatekeepers.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="#contact-form" size="lg">

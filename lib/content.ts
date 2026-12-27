@@ -19,6 +19,8 @@ export type Course = {
   slug: string;
   title: string;
   tagline: string;
+  audience: string;
+  primaryOutcome: string;
   description: string;
   price: number;
   compareAtPrice?: number;
@@ -45,13 +47,13 @@ export const siteConfig = {
   name: "Tobi Adeyemi",
   role: "Creator Economy Coach",
   description:
-    "Tobi Adeyemi helps Nigerian creators turn attention into income with practical courses, digital products, and monetisation systems.",
+    "Tobi Adeyemi helps Nigerian creators turn attention into naira with practical courses, digital offers and WhatsApp-first sales systems built for real life.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://tobiadeyemi.com",
   email: "hello@tobiadeyemi.com",
   phoneDisplay: "+234 801 234 5678",
   whatsappNumber: "2348012345678",
   whatsappDefaultMessage:
-    "Hi Tobi, I found your website and I'd like to ask about your courses.",
+    "Hi Tobi, I saw your site. I am tired of posting for likes without sales. I want to turn my content into income. Can you show me where to start?",
   // Paste your Paystack payment page or product link here.
   // When this is empty, every Buy Now button opens WhatsApp with the course details.
   paystackLink: "",
@@ -87,7 +89,7 @@ export const testimonials: Testimonial[] = [
     location: "Lagos",
     image: "/images/av-adaeze.jpg",
     quote:
-      "I made ₦312,000 in the first 21 days after joining The Content-to-Cash System. I stopped waiting for brand deals and started selling my own offer.",
+      "I had 8,400 followers and no offer. Three weeks after joining, I sold a ₦15,000 styling guide to my Instagram audience and made ₦312,000. My first sale came from a WhatsApp status, not a brand deal.",
     result: "₦312k in 21 days",
   },
   {
@@ -97,8 +99,8 @@ export const testimonials: Testimonial[] = [
     location: "Ibadan",
     image: "/images/av-kunle.jpg",
     quote:
-      "I used to post workout videos and hope for sponsors. Now I have a 6-week coaching programme that sells out before I open the cart.",
-    result: "Programme sold out",
+      "I used to wait for gym brands to sponsor me. I packaged my 6-week home training plan, sent it to 40 people on WhatsApp, and filled 18 slots at ₦20,000 each. That was ₦360,000 before I even posted on Instagram.",
+    result: "₦360k from 18 clients",
   },
   {
     id: "fatima",
@@ -107,7 +109,7 @@ export const testimonials: Testimonial[] = [
     location: "Abuja",
     image: "/images/av-fatima.jpg",
     quote:
-      "My Reels views did not turn into sales until I fixed my hooks. One recipe video brought in 47 new customers in a week.",
+      "My recipe Reels used to get views and nothing else. I fixed my first three seconds and started ending each video with one clear offer. One jollof recipe video brought 47 new customers to my ₦5,000 recipe pack in 7 days.",
     result: "47 customers in 7 days",
   },
   {
@@ -117,7 +119,7 @@ export const testimonials: Testimonial[] = [
     location: "Port Harcourt",
     image: "/images/av-chinedu.jpg",
     quote:
-      "The lessons are simple, practical and built for how we actually sell in Nigeria. I closed my first ₦200,000 cohort in 10 days.",
+      "The lessons are simple, practical and built for how we actually sell in Nigeria. I closed my first ₦200,000 cohort in 10 days with 12 students from WhatsApp. No website, no ads. Just a clear promise and a payment link.",
     result: "₦200k first cohort",
   },
   {
@@ -127,7 +129,7 @@ export const testimonials: Testimonial[] = [
     location: "Kano",
     image: "/images/av-aisha.jpg",
     quote:
-      "I launched a ₦12,500 skincare guide with the blueprint. It made ₦480,000 in its first weekend.",
+      "I launched a ₦12,500 skincare guide to my WhatsApp contacts and Instagram audience. It made ₦480,000 in its first weekend. I finally stopped relying only on the algorithm to feed my business.",
     result: "₦480k launch weekend",
   },
   {
@@ -137,7 +139,7 @@ export const testimonials: Testimonial[] = [
     location: "Lekki",
     image: "/images/av-seyi.jpg",
     quote:
-      "I packaged my knowledge into a digital product while keeping my consulting job. It now adds over ₦500,000 every month.",
+      "I packaged my knowledge into a digital product while keeping my consulting job. It now adds over ₦500,000 every month. I did not quit my job to build it. I built it around my job.",
     result: "₦500k+ every month",
   },
 ];
@@ -147,9 +149,13 @@ export const courses: Course[] = [
     slug: "content-to-cash-system",
     title: "The Content-to-Cash System",
     tagline:
-      "Turn your audience into a predictable income stream — without chasing brand deals or dancing for algorithms.",
+      "Go from posting for likes to selling a clear offer — without a big following, a brand deal or a website.",
+    audience:
+      "Creators, coaches and consultants who are ready to sell their first digital offer.",
+    primaryOutcome:
+      "A clear offer, a 7-day launch plan and your first paying customers — using WhatsApp, Instagram and simple payment links.",
     description:
-      "A practical, Nigeria-first system for creators who want to earn from their knowledge. You will choose the right offer, position it clearly, create content that builds trust, and sell without sounding desperate.",
+      "A practical, Nigeria-first system for creators who want to earn from their knowledge. You will choose the right offer, position it clearly, create content that builds trust, and sell without sounding desperate — using the tools you already have: your phone, WhatsApp, Instagram and a simple payment link.",
     price: 45000,
     compareAtPrice: 75000,
     badge: "Bestseller",
@@ -163,18 +169,19 @@ export const courses: Course[] = [
     coverAlt: "Laptop showing a growing revenue dashboard on a dark desk",
     featured: true,
     outcomes: [
-      "Choose the right digital offer for your audience and your season of life",
-      "Build a simple content plan that attracts buyers, not just likes",
-      "Write hooks and captions that feel natural and still sell",
-      "Turn DMs and comments into real conversations that end in payment",
-      "Price your offer with confidence — even if you are just starting out",
-      "Create a 30-day launch plan you can run while working a 9-to-5",
-      "Use WhatsApp, Instagram and email together without burning out",
-      "Track the few numbers that actually tell you what is working",
+      "Choose one offer your audience can pay for — even if you have under 1,000 followers",
+      "Write WhatsApp and Instagram sales messages that sound like you, not a desperate marketer",
+      "Price your offer in naira and answer 'how much?' without shrinking",
+      "Run a simple 7-day launch around your 9-to-5 and irregular power",
+      "Use Selar, Paystack or bank transfer to collect payments and track orders",
+      "Turn DMs, comments and WhatsApp status views into real conversations",
+      "Build a 30-day content engine without dancing for every trend",
+      "Track the three numbers that tell you what is actually working",
     ],
     includes: [
-      "6 in-depth video modules",
+      "6 in-depth video modules (4.5 hours)",
       "12 plug-and-play templates and scripts",
+      "Selar and Paystack setup guide",
       "Private student community",
       "Lifetime access and free updates",
     ],
@@ -257,7 +264,12 @@ export const courses: Course[] = [
       {
         question: "I do not have a big audience yet. Will this work for me?",
         answer:
-          "Yes. The system is built for creators with a small, engaged audience. You need at least 500 followers and the willingness to show up consistently for 30 days.",
+          "Yes. The system is built for creators with a small, engaged audience. You need at least 500 followers and the willingness to show up consistently for 30 days. One clear offer to 300 engaged people can pay you more than 10,000 random views.",
+      },
+      {
+        question: "I have a 9-to-5 and unstable power. Can I keep up?",
+        answer:
+          "Yes. Lessons are short and mobile-friendly, so you can watch on your phone in the evening or on your commute. Download the worksheets and do one step at a time. The plan is built for real life, not for someone with 8 free hours a day.",
       },
       {
         question: "How long do I have access?",
@@ -272,7 +284,7 @@ export const courses: Course[] = [
       {
         question: "How do I pay?",
         answer:
-          "Click the Buy Now button to pay through Paystack or request payment details on WhatsApp. You can pay in full or ask about the 2-part plan.",
+          "Click the Enrol button to pay through Paystack or Selar, or request bank transfer details on WhatsApp. You can pay in full or ask about the 2-part plan. Access is sent immediately after payment.",
       },
       {
         question: "Is this useful if I sell a service, not a course?",
@@ -287,9 +299,13 @@ export const courses: Course[] = [
     slug: "reels-that-convert",
     title: "Reels That Convert",
     tagline:
-      "Create short videos that earn attention, build trust and make people buy — even if you hate being on camera.",
+      "Make short videos that earn attention, build trust and lead to real sales — even if you hate being on camera.",
+    audience:
+      "Creators who post consistently but get views without sales.",
+    primaryOutcome:
+      "A repeatable short-video system that turns views into DMs and paying customers.",
     description:
-      "A focused shorter course for creators who want better results from short-form video. Learn a simple hook-to-close structure that works on Instagram, TikTok and YouTube Shorts.",
+      "A focused shorter course for creators who want better results from short-form video. Learn a simple hook-to-close structure that works on Instagram, TikTok and YouTube Shorts — without a camera crew or a ring light budget.",
     price: 25000,
     compareAtPrice: 40000,
     badge: "Most popular",
@@ -302,13 +318,13 @@ export const courses: Course[] = [
     coverImage: "/images/cover-b.jpg",
     coverAlt: "Colourful social media icons on a dark background",
     outcomes: [
-      "Write the first 3 seconds of a video so people stop scrolling",
-      "Film clean videos with just your phone and natural light",
-      "Use simple editing to keep retention high",
+      "Hook viewers in the first 3 seconds without clickbait",
+      "Film clean videos with your phone, a window and natural light — even when power is unstable",
+      "Use simple CapCut edits to keep retention high",
       "Turn views into profile visits, DMs and sales",
-      "Build a repeatable weekly Reels plan",
       "Sell in your captions without sounding pushy",
-      "Repurpose one video across three platforms",
+      "Post one video across Instagram, TikTok and YouTube Shorts",
+      "Build a weekly Reels plan you can finish in one evening",
     ],
     includes: [
       "5 practical video modules",
@@ -410,8 +426,12 @@ export const courses: Course[] = [
     title: "The Digital Product Blueprint",
     tagline:
       "Build, launch and sell a digital product people want — from your first idea to your first ₦500,000 launch.",
+    audience:
+      "Creators and coaches ready to turn a skill into a product they can sell again and again.",
+    primaryOutcome:
+      "A validated digital product, a price that respects your work and a 14-day launch plan.",
     description:
-      "A step-by-step blueprint for turning what you already know into a digital product: an ebook, template, mini-course or membership. Includes pricing, pre-selling and launch planning.",
+      "A step-by-step blueprint for turning what you already know into a digital product: an ebook, template, mini-course or membership. Includes pricing, pre-selling, launch planning and simple checkout with Selar or Paystack.",
     price: 65000,
     compareAtPrice: 95000,
     badge: "Advanced",
@@ -437,6 +457,7 @@ export const courses: Course[] = [
       "5 detailed video modules",
       "14-day launch planner",
       "Validation and pricing worksheets",
+      "Selar and Paystack launch checklist",
       "Lifetime access and updates",
     ],
     curriculum: [
@@ -532,6 +553,10 @@ export const courses: Course[] = [
 
 export function formatNaira(amount: number) {
   return `₦${amount.toLocaleString("en-NG")}`;
+}
+
+export function getSplitPayment(amount: number) {
+  return Math.ceil(amount / 2 / 5000) * 5000;
 }
 
 export function whatsappUrl(message: string = siteConfig.whatsappDefaultMessage) {

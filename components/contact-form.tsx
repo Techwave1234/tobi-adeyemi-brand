@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { CheckCircle2, Loader2, Send } from "lucide-react";
+import { whatsappUrl } from "@/lib/content";
 
 type ApiResponse = {
   ok?: boolean;
@@ -29,35 +30,49 @@ export function ContactForm() {
   );
   const [message, setMessage] = useState("");
   const [honeypot, setHoneypot] = useState("");
+  const [fallbackLink, setFallbackLink] = useState<string | null>(null);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     const formData = new FormData(form);
+    const name = String(formData.get("name") ?? "").trim();
+    const email = String(formData.get("email") ?? "").trim();
+    const topic = String(formData.get("topic") ?? "General").trim();
+    const body = String(formData.get("message") ?? "").trim();
 
     setStatus("loading");
     setMessage("");
+    setFallbackLink(null);
 
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          name: formData.get("name"),
-          email: formData.get("email"),
-          topic: formData.get("topic"),
-          message: formData.get("message"),
+          name,
+          email,
+          topic,
+          message: body,
           website: honeypot,
         }),
       });
       const data = (await response.json()) as ApiResponse;
 
       if (!response.ok || !data.ok) {
+        if (response.status === 503) {
+          setFallbackLink(
+            whatsappUrl(
+              `Hi Tobi, I am ${name} (${email}). I want to talk about ${topic}.\n\n${body}`
+            )
+          );
+        }
         throw new Error(data.error || "Something went wrong. Please try again.");
       }
 
       setStatus("success");
       setMessage("Message received. I usually reply within 2 business days.");
+      setFallbackLink(null);
       form.reset();
     } catch (error) {
       setStatus("error");
@@ -183,14 +198,39 @@ export function ContactForm() {
             )}
           </button>
           <p className="text-xs leading-5 text-ink/45">
-            Prefer WhatsApp? Use the green button at the bottom right.
+            Prefer WhatsApp?{" "}
+            <a
+              href={whatsappUrl(
+                "Hi Tobi, I would like to talk about working together."
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-gold-700 underline decoration-gold/40 underline-offset-4 transition hover:text-ink"
+            >
+              Send your message there
+            </a>
+            .
           </p>
         </div>
 
         {status === "error" ? (
-          <p role="alert" className="text-sm font-medium text-red-600">
-            {message}
-          </p>
+          <div
+            role="alert"
+            className="rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-700"
+          >
+            <p className="font-medium leading-6">{message}</p>
+            {fallbackLink ? (
+              <a
+                href={fallbackLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-xs font-semibold text-cream transition hover:bg-ink-700"
+              >
+                Send it on WhatsApp instead
+                <Send className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            ) : null}
+          </div>
         ) : null}
       </form>
     </div>

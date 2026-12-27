@@ -9,14 +9,14 @@ import { siteConfig } from "@/lib/content";
 export const metadata: Metadata = {
   title: "About Tobi Adeyemi",
   description:
-    "Meet Tobi Adeyemi, a Lagos-based creator economy coach who helps Nigerian creators turn attention into income with practical courses and digital products.",
+    "Meet Tobi Adeyemi, a Lagos-based creator economy coach who helps Nigerian creators turn attention into naira with practical courses and WhatsApp-first sales systems.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "About Tobi Adeyemi",
     description:
-      "Meet the creator economy coach helping Nigerian creators turn attention into income.",
+      "Meet the creator economy coach helping Nigerian creators turn attention into naira.",
     url: `${siteConfig.url}/about`,
   },
 };
@@ -26,7 +26,7 @@ const values = [
     icon: Compass,
     title: "Clarity over hype",
     description:
-      "No vague advice or overnight-success stories. You get simple steps you can understand and use today.",
+      "No vague advice, no overnight-success stories. You get simple steps you can use today, even if you are starting with a small audience and a busy week.",
   },
   {
     icon: Layers,
@@ -38,7 +38,7 @@ const values = [
     icon: BadgeCheck,
     title: "Proof over promises",
     description:
-      "Every lesson is tested with real creators, in real Nigerian conditions, with real customers and real naira.",
+      "Every lesson is tested with real creators, in real Nigerian conditions — with real customers, real data limits and real naira.",
   },
 ];
 
@@ -66,14 +66,16 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.08}>
               <h1 className="mt-5 text-balance text-4xl font-extrabold leading-[1.04] tracking-tightest text-cream sm:text-5xl lg:text-[3.7rem]">
-                I help Nigerian creators stop leaving money on the table.
+                I help Nigerian creators turn attention into naira — without
+                waiting for brands.
               </h1>
             </Reveal>
             <Reveal delay={0.16}>
               <p className="mt-6 max-w-xl text-base leading-7 text-cream/65 sm:text-lg">
                 I am Tobi Adeyemi — a content creator, coach and digital product
                 strategist based in Lagos. I teach creators how to turn the
-                attention they already have into income they can count on.
+                attention they already have into income they can count on,
+                using the phone in their hand and the tools they already know.
               </p>
             </Reveal>
             <Reveal delay={0.24}>
@@ -110,8 +112,8 @@ export default function AboutPage() {
               />
               <div className="relative aspect-[3/4] overflow-hidden rounded-[2.25rem] border border-white/10 bg-ink-800 shadow-card">
                 <Image
-                  src="/images/hero-c.jpg"
-                  alt="Tobi Adeyemi smiling in a portrait"
+                  src="/images/hero-a.jpg"
+                  alt="Tobi Adeyemi, creator economy coach, in a studio portrait"
                   fill
                   priority
                   sizes="(max-width: 1024px) 90vw, 430px"
@@ -153,9 +155,9 @@ export default function AboutPage() {
           <div className="space-y-5 text-base leading-8 text-ink/70">
             <p>
               In 2019, I was posting every day and watching the likes come in.
-              The problem was simple: my bank account did not move. I had
-              attention, but I had no offer. I was waiting for brands to notice
-              me.
+              My bank alert stayed silent. I had attention, but I had no offer.
+              I was waiting for brands to notice me while my data finished and
+              my battery died.
             </p>
             <p>
               Then I changed one thing. I stopped asking, &ldquo;What will get
@@ -166,10 +168,14 @@ export default function AboutPage() {
             </p>
             <p>
               Since then, I have helped over 12,500 students and creators across
-              Nigeria and beyond do the same — from fashion creators in Lagos to
-              fitness coaches in Ibadan and skincare founders in Kano. The
-              lessons are practical, the examples are local, and the goal is
-              always the same: help you earn from what you already know.
+              Nigeria do the same — from fashion creators in Lagos to fitness
+              coaches in Ibadan and skincare founders in Kano. No big team. No
+              office in Victoria Island. No waiting for a brand deal.
+            </p>
+            <p>
+              Some weeks the light will go, the data will finish, and Instagram
+              will show your post to 300 people. I built this system for those
+              weeks too — so your income does not depend on perfect conditions.
             </p>
 
             <blockquote className="rounded-3xl border-l-4 border-gold bg-white/60 p-6 font-display text-xl font-semibold leading-8 tracking-tight text-ink sm:p-7 sm:text-2xl">

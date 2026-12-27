@@ -3,11 +3,13 @@
 import { useState, type FormEvent } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, CheckCircle2, Loader2 } from "lucide-react";
+import { whatsappUrl } from "@/lib/content";
 
 type ApiResponse = {
   ok?: boolean;
   error?: string;
   downloadUrl?: string;
+  stored?: boolean;
 };
 
 export function LeadMagnetForm() {
@@ -18,6 +20,7 @@ export function LeadMagnetForm() {
   >("idle");
   const [message, setMessage] = useState("");
   const [downloadUrl, setDownloadUrl] = useState<string | null>(null);
+  const [stored, setStored] = useState(true);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -42,7 +45,12 @@ export function LeadMagnetForm() {
 
       setStatus("success");
       setDownloadUrl(data.downloadUrl ?? null);
-      setMessage("You are in. Your planner is ready below.");
+      setStored(data.stored !== false);
+      setMessage(
+        data.stored === false
+          ? "Your planner is ready below."
+          : "You are in. Your planner is ready below."
+      );
       setEmail("");
     } catch (error) {
       setStatus("error");
@@ -70,7 +78,7 @@ export function LeadMagnetForm() {
               autoComplete="email"
               value={email}
               onChange={(event) => setEmail(event.target.value)}
-              placeholder="Your best email"
+              placeholder="Enter your best email"
               className="h-[52px] w-full rounded-full border border-white/15 bg-white/[0.06] px-5 text-sm text-cream placeholder:text-cream/35 transition focus:border-gold focus:outline-none"
             />
           </div>
@@ -86,7 +94,7 @@ export function LeadMagnetForm() {
               </>
             ) : (
               <>
-                Send it to me
+                Send me the planner
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </>
             )}
@@ -105,7 +113,7 @@ export function LeadMagnetForm() {
         />
 
         <p className="text-xs leading-5 text-cream/45">
-          No spam. Unsubscribe anytime. Your email stays private.
+          Free. No spam. Unsubscribe anytime. Your email stays private.
         </p>
       </form>
 
@@ -136,6 +144,22 @@ export function LeadMagnetForm() {
                     Open your 7-Day Content Planner
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
+                ) : null}
+                {!stored ? (
+                  <p className="mt-2 text-xs leading-5 text-cream/50">
+                    Email saving is not connected on this site yet.{" "}
+                    <a
+                      href={whatsappUrl(
+                        "Hi Tobi, I just downloaded the 7-Day Content Planner. I want to join the creator community and get weekly prompts."
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-gold underline decoration-gold/40 underline-offset-4 transition hover:text-gold-200"
+                    >
+                      Join the WhatsApp community
+                    </a>{" "}
+                    for weekly prompts.
+                  </p>
                 ) : null}
               </div>
             </div>
