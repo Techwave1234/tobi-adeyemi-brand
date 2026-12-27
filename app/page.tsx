@@ -630,7 +630,12 @@ export default function HomePage() {
                         </p>
                       </div>
                       <div className="flex flex-col gap-3 sm:flex-row xl:flex-col">
-                        <ButtonLink href={buyLink} external size="lg">
+                        <ButtonLink
+                          href={buyLink}
+                          external
+                          size="lg"
+                          className="whitespace-nowrap px-4 text-[0.85rem] sm:px-7 sm:text-[0.95rem]"
+                        >
                           Enrol now — instant access
                         </ButtonLink>
                         <ButtonLink
