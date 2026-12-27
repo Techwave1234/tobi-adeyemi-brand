@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --header-height: 4.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  background-color: #08080a;
+}
+
+body {
+  @apply bg-ink font-sans text-cream antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  @apply bg-gold text-ink;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid #d9a84a;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-gold;
+  }
+
+  .eyebrow-dark {
+    @apply inline-flex items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-gold-700;
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .bg-grid-dark {
+    background-image:
+      linear-gradient(to right, rgba(8, 8, 10, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(8, 8, 10, 0.06) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(120deg, #f5e7c6 0%, #d9a84a 48%, #a97622 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-radial-gold {
+    background: radial-gradient(circle at center, rgba(217, 168, 74, 0.2), transparent 68%);
+  }
+
+  .card-lift {
+    @apply transition duration-300 hover:-translate-y-1;
+  }
+
+  .legal-copy {
+    @apply space-y-8 text-sm leading-7 text-ink/70 sm:text-base;
+  }
+
+  .legal-copy h2 {
+    @apply font-display text-xl font-bold tracking-tight text-ink sm:text-2xl;
+  }
+
+  .legal-copy p {
+    @apply mt-3;
+  }
+
+  .legal-copy ul {
+    @apply mt-3 list-disc space-y-2 pl-5;
+  }
+
+  .legal-copy a {
+    @apply font-medium text-gold-700 underline decoration-gold/40 underline-offset-4 transition hover:text-ink;
+  }
+}
+
+@layer utilities {
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
