@@ -37,7 +37,7 @@ export function CourseCard({ course }: { course: Course }) {
           </div>
         </div>
 
-        <div className="flex flex-1 flex-col p-6 sm:p-7">
+        <div className="flex flex-1 flex-col p-5 sm:p-6">
           <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-ink/50">
             <span>{course.level}</span>
             <span aria-hidden="true">·</span>
@@ -50,8 +50,8 @@ export function CourseCard({ course }: { course: Course }) {
             {course.title}
           </h3>
 
-          <div className="mt-5 rounded-2xl border border-ink/10 bg-white/65 p-4">
-            <p className="text-[0.6rem] font-bold uppercase tracking-[0.18em] text-gold-700">
+          <div className="mt-4 rounded-2xl border border-ink/10 bg-white/65 p-3.5">
+            <p className="text-[0.58rem] font-bold uppercase tracking-[0.18em] text-gold-700">
               Who it&apos;s for
             </p>
             <p className="mt-1.5 text-sm leading-6 text-ink/70">
@@ -59,8 +59,8 @@ export function CourseCard({ course }: { course: Course }) {
             </p>
           </div>
 
-          <div className="mt-3 rounded-2xl border border-gold/25 bg-gold/[0.08] p-4">
-            <p className="text-[0.6rem] font-bold uppercase tracking-[0.18em] text-gold-700">
+          <div className="mt-2.5 rounded-2xl border border-gold/25 bg-gold/[0.08] p-3.5">
+            <p className="text-[0.58rem] font-bold uppercase tracking-[0.18em] text-gold-700">
               Main outcome
             </p>
             <p className="mt-1.5 text-sm leading-6 text-ink/80">
@@ -68,8 +68,8 @@ export function CourseCard({ course }: { course: Course }) {
             </p>
           </div>
 
-          <div className="mt-auto pt-6">
-            <div className="flex items-end justify-between gap-4 border-t border-ink/10 pt-5">
+          <div className="mt-auto pt-5">
+            <div className="flex items-end justify-between gap-4 border-t border-ink/10 pt-4">
               <div>
                 <span className="block text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-ink/40">
                   One-time payment

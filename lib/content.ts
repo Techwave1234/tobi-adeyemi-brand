@@ -6,6 +6,7 @@ export type Testimonial = {
   image: string;
   quote: string;
   result?: string;
+  offer?: string;
 };
 
 export type CurriculumModule = {
@@ -53,7 +54,7 @@ export const siteConfig = {
   phoneDisplay: "+234 801 234 5678",
   whatsappNumber: "2348012345678",
   whatsappDefaultMessage:
-    "Hi Tobi, I saw your site. I am tired of posting for likes without sales. I want to turn my content into income. Can you show me where to start?",
+    "Hi Tobi, I saw your site. I want to stop posting for likes and start selling my first offer. Is The Content-to-Cash System right for me?",
   // Paste your Paystack payment page or product link here.
   // When this is empty, every Buy Now button opens WhatsApp with the course details.
   paystackLink: "",
@@ -88,8 +89,9 @@ export const testimonials: Testimonial[] = [
     role: "Fashion creator",
     location: "Lagos",
     image: "/images/av-adaeze.jpg",
+    offer: "₦15k styling guide",
     quote:
-      "I had 8,400 followers and no offer. Three weeks after joining, I sold a ₦15,000 styling guide to my Instagram audience and made ₦312,000. My first sale came from a WhatsApp status, not a brand deal.",
+      "I sold a ₦15,000 styling guide to my Instagram audience after three weeks. My first sale came from a WhatsApp status, not a brand deal.",
     result: "₦312k in 21 days",
   },
   {
@@ -98,8 +100,9 @@ export const testimonials: Testimonial[] = [
     role: "Fitness coach",
     location: "Ibadan",
     image: "/images/av-kunle.jpg",
+    offer: "6-week training plan",
     quote:
-      "I used to wait for gym brands to sponsor me. I packaged my 6-week home training plan, sent it to 40 people on WhatsApp, and filled 18 slots at ₦20,000 each. That was ₦360,000 before I even posted on Instagram.",
+      "I sent my 6-week home training plan to 40 people on WhatsApp and filled 18 slots at ₦20,000 each — ₦360,000 before I even posted on Instagram.",
     result: "₦360k from 18 clients",
   },
   {
@@ -108,8 +111,9 @@ export const testimonials: Testimonial[] = [
     role: "Food creator",
     location: "Abuja",
     image: "/images/av-fatima.jpg",
+    offer: "₦5k recipe pack",
     quote:
-      "My recipe Reels used to get views and nothing else. I fixed my first three seconds and started ending each video with one clear offer. One jollof recipe video brought 47 new customers to my ₦5,000 recipe pack in 7 days.",
+      "One jollof recipe Reel brought 47 customers to my ₦5,000 recipe pack in 7 days after I fixed my first three seconds.",
     result: "47 customers in 7 days",
   },
   {
@@ -118,8 +122,9 @@ export const testimonials: Testimonial[] = [
     role: "Tech educator",
     location: "Port Harcourt",
     image: "/images/av-chinedu.jpg",
+    offer: "₦200k tech cohort",
     quote:
-      "The lessons are simple, practical and built for how we actually sell in Nigeria. I closed my first ₦200,000 cohort in 10 days with 12 students from WhatsApp. No website, no ads. Just a clear promise and a payment link.",
+      "I closed my first ₦200,000 cohort in 10 days with 12 students from WhatsApp. No website, no ads — just a clear promise and a payment link.",
     result: "₦200k first cohort",
   },
   {
@@ -128,8 +133,9 @@ export const testimonials: Testimonial[] = [
     role: "Skincare founder",
     location: "Kano",
     image: "/images/av-aisha.jpg",
+    offer: "₦12.5k skincare guide",
     quote:
-      "I launched a ₦12,500 skincare guide to my WhatsApp contacts and Instagram audience. It made ₦480,000 in its first weekend. I finally stopped relying only on the algorithm to feed my business.",
+      "I launched a ₦12,500 skincare guide to my WhatsApp contacts and Instagram audience. It made ₦480,000 in its first weekend.",
     result: "₦480k launch weekend",
   },
   {
@@ -138,8 +144,9 @@ export const testimonials: Testimonial[] = [
     role: "Real estate consultant",
     location: "Lekki",
     image: "/images/av-seyi.jpg",
+    offer: "Digital product",
     quote:
-      "I packaged my knowledge into a digital product while keeping my consulting job. It now adds over ₦500,000 every month. I did not quit my job to build it. I built it around my job.",
+      "I built a digital product around my consulting job. It now adds over ₦500,000 every month without me quitting.",
     result: "₦500k+ every month",
   },
 ];

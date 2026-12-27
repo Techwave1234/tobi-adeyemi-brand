@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Sparkles } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import { ButtonLink } from "@/components/button-link";
 import { CourseCard } from "@/components/course-card";
 import { Reveal } from "@/components/reveal";
@@ -25,7 +25,7 @@ export default function CoursesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-ink pb-16 pt-32 sm:pb-20 sm:pt-40">
+      <section className="relative overflow-hidden bg-ink pb-12 pt-28 sm:pb-16 sm:pt-36">
         <div
           className="absolute inset-0 bg-grid opacity-40"
           aria-hidden="true"
@@ -68,7 +68,7 @@ export default function CoursesPage() {
           </Reveal>
 
           <Reveal delay={0.15}>
-            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-xs text-cream/45">
+            <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/10 pt-5 text-xs text-cream/45">
               <span className="inline-flex items-center gap-2">
                 <Sparkles className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
                 Lifetime access
@@ -82,9 +82,9 @@ export default function CoursesPage() {
       </section>
 
       {/* Course grid */}
-      <section id="courses-list" className="bg-cream py-20 sm:py-28">
+      <section id="courses-list" className="bg-cream py-16 sm:py-24">
         <div className="container-shell">
-          <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <SectionHeading
               tone="dark"
               eyebrow="Start here"
@@ -97,7 +97,33 @@ export default function CoursesPage() {
             </div>
           </div>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-3 md:grid-cols-3">
+            {courses.map((course, index) => (
+              <a
+                key={course.slug}
+                href={`#${course.slug}`}
+                className="group rounded-2xl border border-ink/10 bg-cream-50 p-4 transition duration-300 hover:-translate-y-0.5 hover:border-gold/60 hover:bg-white hover:shadow-[0_14px_36px_rgba(8,8,10,0.08)]"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[0.6rem] font-bold uppercase tracking-[0.18em] text-gold-700">
+                    Path 0{index + 1}
+                  </span>
+                  <ArrowUpRight
+                    className="h-4 w-4 text-ink/35 transition duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-gold-700"
+                    aria-hidden="true"
+                  />
+                </div>
+                <p className="mt-2 font-display text-base font-bold leading-snug text-ink">
+                  {course.title}
+                </p>
+                <p className="mt-1 text-xs leading-5 text-ink/55">
+                  {course.audience}
+                </p>
+              </a>
+            ))}
+          </div>
+
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {courses.map((course, index) => (
               <Reveal key={course.slug} delay={index * 0.08} className="h-full">
                 <CourseCard course={course} />
@@ -106,7 +132,7 @@ export default function CoursesPage() {
           </div>
 
           <Reveal delay={0.15}>
-            <div className="mt-10 flex flex-col gap-4 rounded-[1.75rem] border border-ink/10 bg-cream-50 p-6 text-sm leading-6 text-ink/60 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+            <div className="mt-8 flex flex-col gap-4 rounded-[1.75rem] border border-ink/10 bg-cream-50 p-5 text-sm leading-6 text-ink/60 sm:flex-row sm:items-center sm:justify-between sm:p-6">
               <p>
                 Every course comes with lifetime access, templates and free
                 updates. You can pay in full or split it into 2 payments — just
@@ -128,10 +154,10 @@ export default function CoursesPage() {
       </section>
 
       {/* Help choosing */}
-      <section className="bg-ink py-20 sm:py-24">
+      <section className="bg-ink py-16 sm:py-20">
         <div className="container-shell">
           <Reveal>
-            <div className="grid gap-8 rounded-[2rem] border border-white/10 bg-white/[0.03] p-7 sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
+            <div className="grid gap-6 rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <span className="eyebrow">
                   <span className="h-px w-6 bg-current" aria-hidden="true" />

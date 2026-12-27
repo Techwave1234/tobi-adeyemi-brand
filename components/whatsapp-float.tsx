@@ -5,24 +5,28 @@ import { usePathname } from "next/navigation";
 import { getCourse, siteConfig, whatsappUrl } from "@/lib/content";
 
 function getContextMessage(pathname: string) {
+  if (pathname === "/") {
+    return "Hi Tobi, I saw your site. I want to stop posting for likes and start selling my first offer. Is The Content-to-Cash System right for me?";
+  }
+
   if (pathname === "/courses") {
-    return "Hi Tobi, I am not sure which course is right for me. Can you help me choose?";
+    return "Hi Tobi, I want to sell my first digital offer. Is The Content-to-Cash System right for me, or should I start with another course?";
   }
 
   if (pathname.startsWith("/courses/")) {
     const slug = pathname.split("/")[2] ?? "";
     const course = getCourse(slug);
     if (course) {
-      return `Hi Tobi, I have a question about "${course.title}". Can you help me?`;
+      return `Hi Tobi, I want to enrol in "${course.title}". I have a quick question before I pay. Can you help me?`;
     }
   }
 
   if (pathname === "/resources") {
-    return "Hi Tobi, I just downloaded the 7-Day Content Planner. I want to ask about my next step.";
+    return "Hi Tobi, I just got the 7-Day Content Planner. I want to turn it into my first offer. Where should I start?";
   }
 
   if (pathname === "/about") {
-    return "Hi Tobi, I read your story and I want to ask about your courses.";
+    return "Hi Tobi, I read your story and I want to start selling my first offer. Is The Content-to-Cash System right for me?";
   }
 
   if (pathname === "/contact") {
